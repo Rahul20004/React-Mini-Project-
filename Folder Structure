@@ -1,0 +1,21 @@
+student-result-app/
+│
+├── db.json                  → JSON Server database
+│
+├── src/
+│   ├── components/
+│   │   ├── StudentList.jsx     → Displays all students + actions
+│   │   ├── StudentForm.jsx     → Add / Edit form
+│   │   └── StudentDetails.jsx  → View details of a student
+│   │
+│   ├── services/
+│   │   └── studentService.js   → API functions (CRUD)
+│   │
+│   ├── App.jsx                 → Main app logic + screen switching
+│   └── index.js                → React entry point
+│
+├── public/
+│   └── index.html
+│
+├── package.json
+└── node_modules/
